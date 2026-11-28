@@ -7,7 +7,7 @@ This is a lower computer example for the ECU UGV robots with General Driver
 
 \*The old version of UGV02 is driven by General Driver.
 
-![](./README_footage/e68d0b0b61a8472526149647160803b.jpg)
+![](./README_footage/e68d0b0b61a8472526149647160803b.png)
 
 ## Basic Description
 The UGV robots utilize both an upper computer and a lower computer. This repository contains the program running on the lower computer, which is typically a ESP32 on **General Driver for Robots**.  
