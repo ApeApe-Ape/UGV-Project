@@ -46,7 +46,7 @@ In this command, the s directive denotes a robot-type setting. The first digit, 
 
 # License
 ugv_base_general for the Waveshare UGV Robots: an open source robotics platform for the Robots based on **General Driver**.
-Copyright (C) 2024 [Waveshare](https://www.waveshare.com/)
+Copyright (C) 2025 [Waveshare](https://www.waveshare.com/)
 
 This program is free software: you can redistribute it and/or modify
 it under the terms of the GNU General Public License as published by
